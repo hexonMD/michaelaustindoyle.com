@@ -1,33 +1,92 @@
 <!DOCTYPE html>
 <html lang="en-CA"><head>
 <meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
-<title>Michael Doyle — Product design and development</title>
-<meta name="description" content="Websites, iPhone apps and hardware projects by Michael Doyle. Co-founder of CampMatch and mihom, based on Vancouver Island.">
-<meta property="og:image" content="https://michaelaustindoyle.com/campmatch.jpg">
+<title>Michael Doyle — Technical founder, applied AI and data engineering</title>
+<meta name="description" content="Michael Doyle builds web scrapers, data pipelines and applied AI products on Vancouver Island. See how BuildIntel turns 9.1 million permits into 3.9 million projects.">
+<meta property="og:image" content="https://michaelaustindoyle.com/buildintel.jpg">
+<link rel="canonical" href="https://michaelaustindoyle.com/">
+<meta property="og:title" content="Michael Doyle — Applied AI &amp; data engineering">
+<meta property="og:description" content="A closer look at the data pipelines behind BuildIntel, CampMatch and OpenCampsite, plus my web and mobile projects.">
 <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 50 50'%3E%3Crect width='50' height='50' fill='%23151515'/%3E%3Ctext fill='white' x='4' y='35' font-family='Arial' font-weight='bold' font-size='28'%3EMD%3C/text%3E%3C/svg%3E">
 <style>
 *{box-sizing:border-box}body{font:1rem/1.5 "Helvetica Neue",Helvetica,Arial,sans-serif;color:#141414;margin:auto;width:min(89%,1370px);-webkit-font-smoothing:antialiased}html{scroll-padding-top:25px}h1,h2,h3,p{margin:0}a,button{font:inherit;color:inherit;cursor:pointer;text-decoration:none}button{padding:0;border:0;background:transparent;text-align:left}a:hover,button:hover,summary:hover{color:#204bcd}a:focus-visible,button:focus-visible,summary:focus-visible{outline:3px solid #305ad8;outline-offset:4px}header,nav,.caption,footer,.links,.sectionHead{display:flex;align-items:center;justify-content:space-between;gap:20px}header{padding:25px 0;border-bottom:1px solid #dedede}nav{gap:32px;font-size:.97rem}.logo{font-weight:950;letter-spacing:-.105em;font-size:1.65rem;line-height:1}.logo i{color:#2450e4;font-style:normal}.under,.links a,.links button{border-bottom:1px solid #aaa;line-height:1.35}.under:hover,.links :hover{border-color:currentColor}.intro{display:grid;grid-template-columns:1.28fr 1fr;align-items:center;gap:5%;padding:clamp(50px,5.45vw,85px) 0}.intro p{max-width:31em;font-size:clamp(1.06rem,1.4vw,1.32rem);letter-spacing:-.025em;line-height:1.45}h1{font-size:clamp(3.3rem,7.65vw,7.4rem);letter-spacing:-.066em;line-height:1;font-weight:600;margin-left:-.055em}h2{font-size:1.55rem;letter-spacing:-.045em}h3{font-size:1.37rem;letter-spacing:-.04em}.sectionHead{border-top:1px solid #dedede;padding:22px 0}.grid{display:grid;grid-template-columns:1fr 1fr;gap:46px 2.3vw}.preview{display:block;overflow:hidden;background:#f5f5f5;aspect-ratio:1.767;width:100%;position:relative;border-radius:7px}.preview:after{content:"";position:absolute;inset:0;border:1px solid #0001;border-radius:inherit;pointer-events:none}.preview img{display:block;width:101.3%;height:100%;object-fit:cover;object-position:top left;transition:transform .25s}.preview:hover img{transform:scale(1.018)}.caption{margin:17px 0 5px}.links{gap:16px;font-size:.93rem}.summary{color:#545454;letter-spacing:-.01em;max-width:55ch}.switch{display:flex;gap:19px}.switch button{font-size:.94rem;color:#646464;display:flex;align-items:center;gap:7px}.switch button[aria-pressed=true]{color:black;font-weight:bold}.switch svg{width:15px;fill:currentColor}.list{grid-template-columns:1fr;gap:0}.list .preview{display:none}.list article{border-top:1px solid #ddd;padding:17px 0}.list .caption{margin-top:0}section+section{margin-top:80px}#mobile .grid{grid-template-columns:repeat(3,1fr)}.pair{display:flex;justify-content:center;gap:5%;padding:8% 0;background:#f2f2f2;border-radius:7px}.pair img{width:40%;height:auto;display:block;border-radius:12%/5.5%}.pair img{aspect-ratio: 216 / 469;object-fit:cover;object-position:top}#apps article:nth-child(-n+2) .pair img{object-fit:contain;background:#fff;border-radius:6%/3%}details{border-top:1px solid #ddd}summary{list-style:none;display:flex;align-items:center;gap:10px;padding:19px 0;cursor:pointer;font-weight:600;font-size:1.08rem;letter-spacing:-.02em}summary::-webkit-details-marker{display:none}summary span{margin-left:auto;font-weight:400;color:#666;font-size:.95rem}summary:after{content:'+';width:22px;text-align:right;font-weight:400;font-size:1.35rem;line-height:1}details[open] summary:after{content:'−'}details p{max-width:64ch;margin-bottom:22px}#about{display:grid;grid-template-columns:1fr 2fr;gap:24px;border-top:1px solid #ddd;padding-top:40px}#about p{font-size:1.22rem;line-height:1.55;max-width:58ch;margin-bottom:18px;letter-spacing:-.02em}footer{border-top:1px solid #ddd;margin-top:60px;padding:24px 0;font-size:.92rem}dialog{border:0;padding:0;width:min(90%,820px);max-height:91dvh;border-radius:9px}dialog::backdrop{background:#0009}.inside{padding:30px}.inside p{max-width:64ch;margin:10px 0 24px;font-size:1.08rem}.inside a{font-weight:bold}.close{position:absolute;right:13px;top:13px;border-radius:50%;background:white;box-shadow:0 1px 10px #0002;text-align:center;width:42px;height:42px;line-height:1;font-size:26px}.shot{overflow:hidden;border-bottom:1px solid #ddd}.shot img{display:block;width:101.3%}body:has(dialog[open]){overflow:hidden}
 @media(max-width:980px){.intro{grid-template-columns:1fr;gap:19px}h1{font-size:10vw}.intro p{max-width:39em}.grid{gap:36px 22px}#mobile .grid{grid-template-columns:repeat(2,1fr)}nav{gap:21px}.caption{flex-wrap:wrap;gap:6px 15px}}
 @media(max-width:720px){body{width:90%}nav{gap:16px;font-size:.91rem}.logo{font-size:1.3rem}header{gap:10px;padding:20px 0}.intro{padding:40px 0;gap:16px}h1{font-size:13vw}.grid,#mobile .grid{grid-template-columns:1fr}.preview{border-radius:4px}.caption{margin-top:13px}.links{font-size:.91rem;gap:12px}.sectionHead{padding:18px 0}h2{font-size:1.34rem}h3{font-size:1.23rem}.switch{gap:14px}.switch button{font-size:.9rem}section+section{margin-top:52px}#about{grid-template-columns:1fr;padding-top:25px}#about p{font-size:1.08rem}.inside{padding:20px}summary span{font-size:.85rem}footer{margin-top:29px}.pair{padding:6% 0}.pair img{width:38%}}
 @media(max-width:460px){nav a:first-child{display:none}.switch svg{display:none}}@media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}*{transition:none!important}}
+
+.intro .role{margin-top:14px;font-size:clamp(1rem,1.4vw,1.35rem);letter-spacing:-.025em;line-height:1.35;font-weight:500;color:#414141}
+.role span{display:inline-block;margin:0 .46em;color:#2450e4}
+.intro p a{color:#204bcd;text-decoration:underline;text-decoration-thickness:1px;text-underline-offset:.18em}
+#engineering{border-top:1px solid #d8d8d8;padding-top:30px}
+#engineering .sectionHead{border:0;padding:0 0 20px;flex-wrap:wrap;gap:8px 16px}
+#engineering .sectionHead a{font-size:.96rem}
+#engineering>p{max-width:67ch;font-size:clamp(1.08rem,1.4vw,1.28rem);line-height:1.48;letter-spacing:-.02em}
+.figures{margin:32px 0;display:grid;grid-template-columns:repeat(3,1fr);gap:15px}
+.figures div{display:flex;flex-direction:column-reverse;justify-content:flex-end;gap:4px}
+.figures dd{margin:0;font-size:clamp(2.45rem,4.6vw,4.6rem);line-height:1.07;font-weight:600;letter-spacing:-.065em;font-variant-numeric:lining-nums}
+.figures dt,.source{color:#545454}
+.pipeline{background:#f4f6f9;padding:clamp(22px,2.8vw,41px);border-radius:8px}
+.steps{display:grid;grid-template-columns:repeat(4,1fr);position:relative;gap:0}
+.steps:before{content:'';position:absolute;left:12.5%;right:12.5%;top:20px;height:1px;background:#a0adbe}
+.steps button{display:flex;flex-direction:column;position:relative;align-items:center;gap:11px;font-size:1rem;line-height:1.25;font-weight:600;text-align:center;letter-spacing:-.025em;padding-bottom:19px;border-bottom:1px solid #d0d5de}
+.steps button svg{padding:9px;width:41px;height:41px;background:#fff;color:#485268;border-radius:50%;box-shadow:0 0 0 1px #ccd1dc;transition:background .18s}
+.steps button[aria-selected=true]{color:#1b48cd;box-shadow:inset 0 -2px #2450e4;border-color:#2450e4}
+.steps button[aria-selected=true] svg{background:#2450e4;color:#fff;box-shadow:none}
+.steps button:hover svg{box-shadow:0 0 0 2px #2450e4}
+.stage{display:grid;grid-template-columns:1fr 1fr;gap:5%;align-items:start;padding-top:30px}
+.stage p{line-height:1.55;color:#35393e;max-width:58ch;margin:9px 0 0}
+.stage h3{line-height:1.25}
+.stage .technology{color:#536072;font-size:.92rem;margin-top:16px}
+.stage table{background:#fff;width:100%;border-collapse:collapse;font-size:.95rem;line-height:1.45;overflow-wrap:anywhere}
+.stage th,.stage td{padding:11px 16px;text-align:left;vertical-align:top;border-bottom:1px solid #e6e8ec}
+.stage th{font-weight:500;color:#4f5868;width:33%}
+.stage td{font-family:Consolas,monospace;font-size:.9rem}
+.stage caption{text-align:left;font-weight:600;font-size:.9rem;color:#526073;padding:0 0 9px}
+.source{font-size:.9rem;margin-top:13px;line-height:1.6}
+.inside .project-tech{border-top:1px solid #ddd;padding-top:15px;font-size:.96rem;color:#505050}
+.inside .detail-links{display:flex;flex-wrap:wrap;gap:16px}
+.inside .detail-links a{font-weight:500}
+dialog .close{position:sticky;float:right;top:12px;margin:13px 13px -56px 0;z-index:2}
+@media(max-width:980px){.intro .role{font-size:1.15rem}.stage{grid-template-columns:1fr;gap:20px}.stage p{max-width:100%}}
+@media(max-width:720px){.intro .role{font-size:1rem;margin-top:10px}.intro{padding:34px 0 32px}.intro p{font-size:1.02rem}.figures{margin:23px 0;gap:10px}.figures dt{font-size:.9rem;line-height:1.3}.figures dd{font-size:clamp(1.8rem,8.7vw,2.7rem)}.pipeline{padding:20px 12px 14px}.steps button{font-size:.89rem;padding:0 3px 14px;gap:8px}.steps button svg{width:34px;height:34px;padding:7px}.steps:before{top:17px}.stage{padding:22px 4px 1px}.stage th,.stage td{padding:9px 8px;font-size:.875rem}.stage th{width:35%}header{gap:8px}nav{gap:clamp(11px,3.4vw,18px)}nav a:first-child{display:none}#engineering .sectionHead{padding-bottom:14px}}
+@media(max-width:390px){nav{gap:10px;font-size:.88rem}.role span{margin:0 .26em}.intro .role{font-size:.94rem}}
+@media(max-width:380px){nav .under{display:none}nav{gap:16px}.intro .role{text-wrap:balance}.role span{display:block;height:0;overflow:hidden}.figures dt{text-wrap:balance}}
+@media(max-width:355px){.steps button{font-size:.83rem}.pipeline{padding-inline:7px}nav{gap:10px}}
 </style></head>
 <body id="top">
-<header><a href="#top" class="logo" aria-label="Michael Doyle home">MD<i>.</i></a><nav><a href="#web">Web</a><a href="#mobile">Mobile apps</a><a href="#about">About</a><a class="under" href="https://www.linkedin.com/in/michael-doyle-114a7112/">LinkedIn</a></nav></header>
+<header><a href="#top" class="logo" aria-label="Michael Doyle home">MD<i>.</i></a><nav><a href="#web">Web</a><a href="#engineering">Engineering</a><a href="#mobile">Mobile apps</a><a href="#about">About</a><a class="under" href="https://www.linkedin.com/in/michael-doyle-114a7112/">LinkedIn</a></nav></header>
 <main>
-<div class="intro"><h1>Michael Doyle</h1><p>I design and build software on Vancouver Island. I co-founded CampMatch and mihom. Before that, I worked on EA SPORTS NHL and Referral SaaSquatch.</p></div>
+<div class="intro">
+<div><h1>Michael Doyle</h1><p class="role">Technical founder<span>·</span>Applied AI &amp; data engineering</p></div>
+<p>I build web scrapers and data pipelines. For BuildIntel, I <a href="#engineering">grouped 9.1 million permits into 3.9 million projects</a> and used language models to identify what’s being built.</p>
+</div>
 <section id="web"><div class="sectionHead"><h2>Web projects</h2><div class="switch"><button aria-pressed="true"><svg viewBox="0 0 16 16"><path d="M0 0h7v7H0zM9 0h7v7H9zM0 9h7v7H0zM9 9h7v7H9z"/></svg>Grid</button><button aria-pressed="false"><svg viewBox="0 0 16 16"><path d="M0 1h16v2H0zM0 7h16v2H0zM0 13h16v2H0z"/></svg>List</button></div></div><div class="grid" id="gallery"></div></section>
+<section id="engineering" aria-labelledby="engineering-title">
+<div class="sectionHead"><h2 id="engineering-title" tabindex="-1">Inside BuildIntel’s data pipeline</h2><a class="under" href="https://buildintelapp.com/methodology" target="_blank" rel="noopener">Sources and methodology</a></div>
+<p>One renovation can generate separate building, plumbing and electrical permits. For a supplier, that’s a single sales lead. I built BuildIntel to group those records by address and identify the firms doing the work.</p>
+<dl class="figures">
+<div><dt>Building permits</dt><dd>9.1M</dd></div>
+<div><dt>Projects tracked</dt><dd>3.9M</dd></div>
+<div><dt>Permit markets</dt><dd>120</dd></div>
+</dl>
+<div class="pipeline">
+<div role="tablist" aria-label="BuildIntel pipeline stages" class="steps"></div>
+<div id="process" tabindex="0" role="tabpanel" class="stage"></div>
+</div>
+<div class="source">Figures from <a class="under" href="https://buildintelapp.com/" target="_blank" rel="noopener">BuildIntel</a>, December 2026. The example records are illustrative.</div>
+</section>
 <section id="mobile"><div class="sectionHead"><h2>Mobile apps</h2><a class="under" href="https://apps.apple.com/ca/developer/michael-doyle/id1896303144">App Store profile</a></div><div class="grid" id="apps"></div><div id="native" style="margin-top:38px"></div></section>
 <section><div class="sectionHead"><h2>Other projects</h2></div><div id="more"></div></section>
-<section id="about"><h2>About me</h2><div><p>CampMatch started with a weekend of trying to plan school breaks for my kids. I had a dozen browser tabs open, each with a different set of dates, age limits and registration rules. I wanted one place to compare them.</p><p>I started in games at EA SPORTS, then spent nearly four years working across product management and UX at Referral SaaSquatch. I studied entrepreneurship at the University of Victoria.</p><p>I’m based in British Columbia and available for fully remote product work from Canada.</p><a class="under" href="https://www.linkedin.com/in/michael-doyle-114a7112/">Get in touch on LinkedIn</a></div></section>
+<section id="about"><h2>About me</h2><div><p>CampMatch started with a weekend of trying to plan school breaks for my kids. I had a dozen browser tabs open, each with a different set of dates, age limits and registration rules. I wanted one place to compare them.</p><p>I co-founded CampMatch and mihom. Earlier, I designed UX for EA SPORTS NHL and spent nearly four years in product management and UX at Referral SaaSquatch. I studied entrepreneurship at the University of Victoria.</p><p>I’m based on Vancouver Island, Canada, and available for fully remote work in applied AI, data engineering and product development.</p><a class="under" href="https://www.linkedin.com/in/michael-doyle-114a7112/">Get in touch on LinkedIn</a></div></section>
 </main><footer><span>© Michael Doyle</span><a href="#top">Back to top</a></footer>
-<dialog aria-labelledby="detailName"><div id="detail"></div><button class="close" aria-label="Close">×</button></dialog>
+<dialog aria-labelledby="detailName"><button class="close" aria-label="Close">×</button><div id="detail"></div></dialog>
 <script>
 const items=[
  [
   "BuildIntel",
   "Business",
-  "Find construction leads in municipal permit records.",
-  "I built BuildIntel for trades and suppliers who want to know what’s being built nearby. It connects permit details with builder profiles and published contact information. For AI-extracted fields, the system keeps the original text and leaves uncertain answers blank.",
+  "I match city permits by address so suppliers can see who’s building what and where.",
+  "A contractor can appear under several spellings across different city portals. I built a pipeline that keeps the original permit, groups records by address and reconciles company names. Suppliers can follow a project from the first application through construction and trace a business contact back to its source.",
   "buildintelapp.com",
   "buildintel",
   "AI"
@@ -35,24 +94,24 @@ const items=[
  [
   "OpenCampsite",
   "Outdoors",
-  "Campsite search and cancellation alerts across Canada and the US.",
-  "I brought availability from provincial and national park reservation systems into one search. Campers can explore a map, check their dates and set a cancellation alert for a full campground. Scheduled updates keep availability separate from the slower work of maintaining park details.",
+  "A campground search engine that checks reservation systems across Canada and the US for openings.",
+  "A park’s location rarely changes. Its last vacant campsite can disappear in seconds. I split catalogue imports from availability checks so the two can run on different schedules. For some reservation systems, I check campgrounds with active alerts more often. Maintenance jobs remove stale results and flag map pins outside the expected province or state.",
   "opencampsite.ca",
   "opencampsite"
  ],
  [
   "CampMatch",
   "Family",
-  "A camp search and registration planner for 50,000+ parents.",
-  "Every school break, I was piecing together registration dates, age limits and schedules from different websites. I co-founded CampMatch to bring those listings into one searchable calendar. We’ve helped over 50,000 parents and reached the Top 25 in the 2026 New Ventures BC competition.",
+  "My scrapers bring camp schedules into one planner that’s helped over 50,000 parents.",
+  "I co-founded CampMatch after spending a weekend comparing registration pages for my kids. I built scrapers and provider integrations to collect dates, ages and locations, then mapped them into a shared format. Each provider has its own sync history, including the result, error and camp count. That gives me a way to investigate a sudden drop in listings before assuming a program is gone. CampMatch reached the Top 25 in the 2026 New Ventures BC competition.",
   "campmatch.ca",
   "campmatch"
  ],
  [
   "FeatherBound",
   "Outdoors",
-  "A field guide that turns bird sightings into a collection.",
-  "I wanted identifying a bird to feel like discovering a new character in a game. Point the camera, identify the species on your device and add its illustration to your BirdDex. The collection gives you a record of what you’ve seen and a reason to look for the next bird.",
+  "A birding app that identifies species offline and turns sightings into an illustrated field guide.",
+  "Birders often have no signal when they need an identification. I built the first pass to run on the phone. For an optional second opinion, a FastAPI service uses BioCLIP 2 to compare an image against roughly 11,000 bird species. It ranks candidates and weighs how likely each species is in the area.",
   "featherbound.app",
   "featherbound",
   "AI"
@@ -60,8 +119,8 @@ const items=[
  [
   "Vibn",
   "AI",
-  "Host apps, manage payments and reach customers from an AI tool.",
-  "Vibn connects the AI tools people already use to the services needed to run a product. A founder can host an app, store data, take payments and plan outreach from the same conversation.",
+  "I connect AI assistants to hosting, databases, payments and marketing tools through MCP.",
+  "I built Vibn so a founder can keep working in the AI tool they already use. Through the Model Context Protocol, an assistant can work with a project’s files, connect storage, deploy the app and help plan its launch. The same workspace works with ChatGPT, Claude, Cursor and Codex.",
   "vibnai.com",
   "vibn",
   "Business"
@@ -95,7 +154,7 @@ const items=[
   "PartPull",
   "Business",
   "Look up vehicle parts by year, make and model.",
-  "When a salvage yard adds a vehicle, PartPull looks up relevant parts and categories. The lookup service caches the results so another search for the same vehicle can reuse that work.",
+  "I built an on-demand scraper for salvage inventory. When a yard adds a vehicle, the service looks up parts by year, make and model. It caches the categories in PostgreSQL so the next matching vehicle can reuse the results.",
   "www.partpull.ca",
   "partpull"
  ],
@@ -103,7 +162,7 @@ const items=[
   "SpotCheck",
   "AI",
   "Turn a narrated walkthrough into a photo inspection report.",
-  "I built a tool that transcribes spoken observations on the device and uses a local language model to sort them by room, issue and action. Video stills sit beside the notes in a PDF, so the person fixing a defect can see what was described.",
+  "I built a video inspection workflow that turns spoken notes into a photo report. On iPhone, WhisperKit transcribes the walkthrough and an on-device language model organizes each issue by room, action and severity. I pair the findings with video stills in a PDF.",
   "",
   "",
   "Business"
@@ -149,13 +208,78 @@ const items=[
  ]
 ];
 const q=s=>document.querySelector(s),dialog=q('dialog'),link=(url,title)=>'<a class="under" href="https://'+url+'" target="_blank" rel="noopener">'+title+'</a>';
-for(const i of [2,5,1,0,3,4]){
+const stack={
+ buildintel:'Web scraping, document parsing, entity resolution and LLM extraction. Built with TypeScript, Playwright, Cheerio, PostgreSQL and Prisma.',
+ campmatch:'TypeScript, Node.js, Playwright, Cheerio, BullMQ, PostgreSQL and React.',
+ opencampsite:'Scheduled imports, cancellation alerts and location checks. Built with Node.js, Express, Prisma and React.',
+ featherbound:'On-device identification and cloud image retrieval with Python, FastAPI, PyTorch and BioCLIP 2.',
+ vibn:'MCP integrations for application hosting, storage, payments and publishing.'
+};
+const stages=[
+ {
+   name:'Collect', icon:'M4 4h16v5H4z M4 15h16v5H4z M7 6.5h1 M7 17.5h1 M12 9v6',
+   title:'Reading different city formats',
+   text:'I pull records from open-data APIs, scrape public permit portals and parse published reports. Most feeds run nightly. Portals that require a full import run weekly. I keep the original record so I can fix a parser and rerun it without fetching everything again.',
+   tools:'TypeScript, Playwright, Cheerio, CSV and PDF parsing',
+   caption:'Example · Three source records',
+   rows:[['Building','14 Cedar Street'],['Plumbing','14 CEDAR ST.'],['Electrical','14 Cedar St']]
+ },
+ {
+   name:'Match', icon:'M4 4h5v5H4z M4 15h5v5H4z M16 9h5v6h-5z M9 6.5h3V12h4 M9 17.5h3V12',
+   title:'Recognizing the same job site',
+   text:'I standardize street names and group related permits by address. I also reconcile different spellings of a company’s name so a supplier can follow the same firm across projects. The underlying permit records stay available for review.',
+   tools:'Address normalization, deduplication and entity resolution',
+   caption:'Example · One project after matching',
+   rows:[['Address','14 Cedar Street'],['Permits','Building, plumbing, electrical'],['Project count','1']]
+ },
+ {
+   name:'Enrich', icon:'M12 3l2.4 6.6L21 12l-6.6 2.4L12 21l-2.4-6.6L3 12l6.6-2.4z M19 2v4 M17 4h4',
+   title:'Knowing when to leave a field blank',
+   text:'I use language models to extract details buried in permit descriptions. The pipeline checks the output against a schema, keeps the supporting text and skips low-confidence results. A self-hosted Qwen model can take over if a cloud model is unavailable.',
+   tools:'LLM routing, structured extraction and Zod validation',
+   caption:'Example · Evidence for a field',
+   rows:[['Source text','“Interior kitchen renovation”'],['Scope','Kitchen renovation'],['Unit count','Unknown · left blank']]
+ },
+ {
+   name:'Monitor', icon:'M2 12h5l3-8 4 16 3-8h5',
+   title:'Separating stale data from failed jobs',
+   text:'A successful import can still deliver old data. I track the newest permit date for each city and flag feeds with no new permits in over 120 days. For AI jobs I track failures, skipped records, token use and estimated cost separately, so I can investigate quality and cost together.',
+   tools:'Feed freshness, job telemetry and model cost tracking',
+   caption:'Example · A feed that needs review',
+   rows:[['Import','Completed'],['Newest permit','126 days old'],['Feed status','Paused']]
+ }
+];
+const tabs=q('.steps'),panel=q('#process');
+function selectStage(i,moveFocus=false){
+ const stage=stages[i];
+ Array.from(tabs.children).forEach((b,j)=>{
+   b.setAttribute('aria-selected',String(i===j));b.tabIndex=i===j?0:-1;
+ });
+ panel.setAttribute('aria-labelledby','stage-'+i);
+ panel.innerHTML='<div><h3>'+stage.title+'</h3><p>'+stage.text+'</p><p class="technology">'+stage.tools+'</p></div><table><caption>'+stage.caption+'</caption><tbody>'+stage.rows.map(([k,v])=>'<tr><th scope="row">'+k+'</th><td>'+v+'</td></tr>').join('')+'</tbody></table>';
+ if(moveFocus)tabs.children[i].focus();
+}
+stages.forEach((stage,i)=>{
+ const b=document.createElement('button');b.id='stage-'+i;b.setAttribute('role','tab');b.setAttribute('aria-controls','process');
+ b.innerHTML='<svg aria-hidden="true" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linejoin="round" stroke-linecap="round"><path d="'+stage.icon+'"/></svg>'+stage.name;
+ b.onclick=()=>selectStage(i);
+ b.onkeydown=e=>{
+  const next={ArrowRight:(i+1)%stages.length,ArrowLeft:(i+stages.length-1)%stages.length,Home:0,End:stages.length-1}[e.key];
+  if(next!==undefined){e.preventDefault();selectStage(next,true)}
+ };
+ tabs.append(b)
+});
+selectStage(0);
+for(const i of [2,5,0,1,3,4]){
  const [name,,desc,story,site,img]=items[i];
  const el=document.createElement('article');
  const pic='<img src="'+img+'.jpg" alt="'+name+' homepage" width="1265" height="712">';
  el.innerHTML='<button type="button" class="preview" aria-label="View '+name+' project" aria-haspopup="dialog">'+pic+'</button><div class="caption"><h3>'+name+'</h3><div class="links"><button aria-haspopup="dialog">Details</button>'+link(site,'Visit site')+'</div></div><p class="summary">'+desc+'</p>';
  for(const b of el.querySelectorAll('button'))b.onclick=()=>{
- q('#detail').innerHTML='<div class="shot">'+pic.replace('height="712"','style="height:auto"')+'</div><div class="inside"><h2 id="detailName">'+name+'</h2><p>'+story+'</p>'+link(site,'Visit '+site)+'</div>';dialog.showModal();dialog.scrollTop=0};
+ q('#detail').innerHTML='<div class="shot">'+pic.replace('height="712"','style="height:auto"')+'</div><div class="inside"><h2 id="detailName">'+name+'</h2><p>'+story+'</p>'+(stack[img]?'<p class="project-tech">'+stack[img]+'</p>':'')+'<div class="detail-links">'+(i===0?'<a class="under" href="#engineering">Explore the data pipeline</a>':'')+link(site,'Visit '+site)+'</div></div>';
+ const jump=dialog.querySelector('a[href="#engineering"]');
+ if(jump)jump.onclick=()=>{dialog.close();q('#engineering-title').focus({preventScroll:true})};
+ dialog.showModal();dialog.scrollTop=0};
  q('#gallery').append(el)
 }
 q('.close').onclick=()=>dialog.close();dialog.onclick=e=>{if(e.target===dialog){let r=dialog.getBoundingClientRect();if(e.clientX<r.left||e.clientX>r.right||e.clientY<r.top||e.clientY>r.bottom)dialog.close()}};
