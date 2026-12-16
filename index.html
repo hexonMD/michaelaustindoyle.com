@@ -3,7 +3,8 @@
 <meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
 <title>Michael Doyle — Technical founder, applied AI and data engineering</title>
 <meta name="description" content="Michael Doyle builds web scrapers, data pipelines and applied AI products on Vancouver Island. See how BuildIntel turns 9.1 million permits into 3.9 million projects.">
-<meta property="og:image" content="https://michaelaustindoyle.com/buildintel.jpg">
+<meta property="og:image" content="https://michaelaustindoyle.com/buildintel-projects.jpg">
+<meta property="og:image:alt" content="BuildIntel’s Greater Victoria permit table and project map">
 <link rel="canonical" href="https://michaelaustindoyle.com/">
 <meta property="og:title" content="Michael Doyle — Applied AI &amp; data engineering">
 <meta property="og:description" content="A closer look at the data pipelines behind BuildIntel, CampMatch and OpenCampsite, plus my web and mobile projects.">
@@ -52,6 +53,52 @@ dialog .close{position:sticky;float:right;top:12px;margin:13px 13px -56px 0;z-in
 @media(max-width:390px){nav{gap:10px;font-size:.88rem}.role span{margin:0 .26em}.intro .role{font-size:.94rem}}
 @media(max-width:380px){nav .under{display:none}nav{gap:16px}.intro .role{text-wrap:balance}.role span{display:block;height:0;overflow:hidden}.figures dt{text-wrap:balance}}
 @media(max-width:355px){.steps button{font-size:.83rem}.pipeline{padding-inline:7px}nav{gap:10px}}
+.intro{padding-block:clamp(36px,4vw,64px)}
+#gallery{align-items:start}
+#gallery .preview img{height:auto;width:100%}
+#gallery .lead .preview{aspect-ratio:auto}
+#gallery #opencampsite .preview{background:#fcfbfa}
+#gallery .browser img,.shot.browser img{width:101.3%}
+.shot img{height:auto;width:100%}
+.pipeline-link{display:inline-block;margin-top:14px;color:#204bcd;border-bottom:1px solid #93a7e4;line-height:1.4}
+.pipeline-link:hover{border-color:currentColor}
+.pipeline-link span{margin-left:4px}
+.views{display:flex;align-items:center;gap:22px;padding:14px 30px 0}
+.views button{font-size:.92rem;border-bottom:2px solid transparent;color:#505050;padding:4px 0}
+.views button[aria-pressed=true]{border-color:#204bcd;color:#204bcd}
+.views+.inside{padding-top:15px}
+@media(min-width:981px) and (max-height:780px){
+ .intro{padding-block:30px}
+ #web .sectionHead{padding-block:16px}
+}
+@media(min-width:721px){
+ #gallery:not(.list) .lead,#gallery:not(.list) .closing{grid-column:1/-1;display:grid;grid-template-columns:1fr 1fr;align-items:center;gap:2.3vw}
+ #gallery:not(.list) .lead{grid-template-columns:minmax(0,2.1fr) minmax(245px,1fr);column-gap:clamp(24px,3vw,50px);padding-bottom:clamp(32px,3.4vw,56px);border-bottom:1px solid #dedede}
+ #gallery:not(.list) .lead .caption,#gallery:not(.list) .closing .caption{margin:0 0 14px;align-items:flex-start;gap:10px;flex-wrap:wrap}
+ #gallery:not(.list) .lead .caption{display:contents}
+ #gallery:not(.list) .lead .project-copy{display:flex;flex-direction:column;align-items:start}
+ #gallery:not(.list) .lead h3{font-size:clamp(1.8rem,3vw,2.95rem);letter-spacing:-.055em;line-height:1.15;margin:0 0 15px}
+ #gallery:not(.list) .lead .links{order:1;margin-top:24px;color:#484848}
+ #gallery:not(.list) .lead .summary{font-size:clamp(1rem,1.3vw,1.21rem);color:#303030;line-height:1.5;letter-spacing:-.015em;max-width:36ch}
+ #gallery:not(.list) .closing{border-top:1px solid #dedede;padding-top:40px}
+ #gallery:not(.list) .closing .preview{grid-column:2;grid-row:1}
+ #gallery:not(.list) .closing .project-copy{grid-column:1;grid-row:1;max-width:46ch}
+ #gallery:not(.list) .closing .caption{align-items:center}
+ #gallery:not(.list) .closing p{max-width:40ch;line-height:1.55}
+}
+@media(min-width:721px) and (max-width:980px){
+ #gallery:not(.list) .lead{grid-template-columns:1.55fr 1fr}
+ #gallery:not(.list) .lead h3{margin-bottom:8px}
+ #gallery:not(.list) .lead .links{margin-top:14px}
+ .intro{grid-template-columns:1.05fr 1fr;gap:5%}h1{font-size:7.2vw}.intro .role{font-size:1rem}.intro>p{font-size:1rem}
+}
+@media(min-width:721px) and (max-width:835px){.role span{display:block;height:0;overflow:hidden}.intro .role{margin-top:9px}}
+@media(max-width:720px){
+ .intro{padding:32px 0 28px}.views{padding-inline:20px}
+ .lead .pipeline-link{margin-top:10px}.lead h3{font-size:1.53rem}
+ #gallery .lead{border-bottom:1px solid #dedede;padding-bottom:26px}
+ #gallery{row-gap:28px}#gallery.list{row-gap:0}#gallery.list .lead{border-bottom:none}
+}
 </style></head>
 <body id="top">
 <header><a href="#top" class="logo" aria-label="Michael Doyle home">MD<i>.</i></a><nav><a href="#web">Web</a><a href="#engineering">Engineering</a><a href="#mobile">Mobile apps</a><a href="#about">About</a><a class="under" href="https://www.linkedin.com/in/michael-doyle-114a7112/">LinkedIn</a></nav></header>
@@ -85,7 +132,7 @@ const items=[
  [
   "BuildIntel",
   "Business",
-  "I match city permits by address so suppliers can see who’s building what and where.",
+  "I pull permits from 120 markets and match them to job sites and contractors. Suppliers can see who’s building nearby and when to call.",
   "A contractor can appear under several spellings across different city portals. I built a pipeline that keeps the original permit, groups records by address and reconciles company names. Suppliers can follow a project from the first application through construction and trace a business contact back to its source.",
   "buildintelapp.com",
   "buildintel",
@@ -94,7 +141,7 @@ const items=[
  [
   "OpenCampsite",
   "Outdoors",
-  "A campground search engine that checks reservation systems across Canada and the US for openings.",
+  "I check reservation systems across Canada and the US for cancellations and alert campers when a spot opens up.",
   "A park’s location rarely changes. Its last vacant campsite can disappear in seconds. I split catalogue imports from availability checks so the two can run on different schedules. For some reservation systems, I check campgrounds with active alerts more often. Maintenance jobs remove stale results and flag map pins outside the expected province or state.",
   "opencampsite.ca",
   "opencampsite"
@@ -102,7 +149,7 @@ const items=[
  [
   "CampMatch",
   "Family",
-  "My scrapers bring camp schedules into one planner that’s helped over 50,000 parents.",
+  "I co-founded CampMatch after opening a dozen tabs to plan my kids’ summer. It’s helped over 50,000 parents compare camps.",
   "I co-founded CampMatch after spending a weekend comparing registration pages for my kids. I built scrapers and provider integrations to collect dates, ages and locations, then mapped them into a shared format. Each provider has its own sync history, including the result, error and camp count. That gives me a way to investigate a sudden drop in listings before assuming a program is gone. CampMatch reached the Top 25 in the 2026 New Ventures BC competition.",
   "campmatch.ca",
   "campmatch"
@@ -110,7 +157,7 @@ const items=[
  [
   "FeatherBound",
   "Outdoors",
-  "A birding app that identifies species offline and turns sightings into an illustrated field guide.",
+  "Birders can identify a species offline, save it in an illustrated field guide and order a print of a favourite bird.",
   "Birders often have no signal when they need an identification. I built the first pass to run on the phone. For an optional second opinion, a FastAPI service uses BioCLIP 2 to compare an image against roughly 11,000 bird species. It ranks candidates and weighs how likely each species is in the area.",
   "featherbound.app",
   "featherbound",
@@ -119,7 +166,7 @@ const items=[
  [
   "Vibn",
   "AI",
-  "I connect AI assistants to hosting, databases, payments and marketing tools through MCP.",
+  "I built an MCP server that lets founders connect a database, deploy their app and plan a launch from ChatGPT, Claude, Cursor or Codex.",
   "I built Vibn so a founder can keep working in the AI tool they already use. Through the Model Context Protocol, an assistant can work with a project’s files, connect storage, deploy the app and help plan its launch. The same workspace works with ChatGPT, Claude, Cursor and Codex.",
   "vibnai.com",
   "vibn",
@@ -128,7 +175,7 @@ const items=[
  [
   "PixelJobs",
   "Creative",
-  "A marketplace for YouTube creators, editors and designers.",
+  "Creators can start with a YouTube video they like and hire the editor or thumbnail designer who worked on it.",
   "A creator hiring an editor needs to see how they handle pacing, storytelling and style. PixelJobs puts examples of work alongside talent profiles and job listings so creators can find a collaborator by looking at what they’ve made.",
   "pixeljobs.cc",
   "pixeljobs",
@@ -270,13 +317,37 @@ stages.forEach((stage,i)=>{
  tabs.append(b)
 });
 selectStage(0);
-for(const i of [2,5,0,1,3,4]){
+const productViews={
+ buildintel:['buildintel-projects',582,'Greater Victoria permit records beside their locations on the BuildIntel map','Project map'],
+ pixeljobs:['pixeljobs-work',712,'PixelJobs video gallery showing the creators credited on each video','Video credits'],
+ opencampsite:['opencampsite-spots',678,'Available sites at British Columbia campgrounds on OpenCampsite','Open campsites'],
+ featherbound:['featherbound-prints',712,'Illustrated robin, cardinal, blue jay and goldfinch prints in FeatherBound','Bird prints']
+};
+const imagePath=file=>file+'.jpg';
+function screenshot(file,height,alt){
+ return '<img src="'+imagePath(file)+'" alt="'+alt+'" width="1265" height="'+height+'">';
+}
+for(const i of [0,2,5,1,3,4]){
  const [name,,desc,story,site,img]=items[i];
  const el=document.createElement('article');
- const pic='<img src="'+img+'.jpg" alt="'+name+' homepage" width="1265" height="712">';
- el.innerHTML='<button type="button" class="preview" aria-label="View '+name+' project" aria-haspopup="dialog">'+pic+'</button><div class="caption"><h3>'+name+'</h3><div class="links"><button aria-haspopup="dialog">Details</button>'+link(site,'Visit site')+'</div></div><p class="summary">'+desc+'</p>';
+ const view=productViews[img],home=screenshot(img,712,name+' homepage');
+ const pic=view?screenshot(...view):home;
+ const trim=view&&view[1]!==712?'':' browser';
+ const pipeline=i===0?'<a href="#engineering" class="pipeline-link">How I built the pipeline<span aria-hidden="true">↓</span></a>':'';
+ el.id=img;
+ if(i===0)el.className='lead';
+ if(i===4)el.className='closing';
+ el.innerHTML='<button type="button" class="preview'+trim+'" aria-label="View '+name+' project" aria-haspopup="dialog">'+pic+'</button><div class="project-copy"><div class="caption"><h3>'+name+'</h3><div class="links"><button aria-haspopup="dialog" aria-label="Details about '+name+'">Details</button>'+link(site,'Visit site')+'</div></div><p class="summary">'+desc+'</p>'+pipeline+'</div>';
  for(const b of el.querySelectorAll('button'))b.onclick=()=>{
- q('#detail').innerHTML='<div class="shot">'+pic.replace('height="712"','style="height:auto"')+'</div><div class="inside"><h2 id="detailName">'+name+'</h2><p>'+story+'</p>'+(stack[img]?'<p class="project-tech">'+stack[img]+'</p>':'')+'<div class="detail-links">'+(i===0?'<a class="under" href="#engineering">Explore the data pipeline</a>':'')+link(site,'Visit '+site)+'</div></div>';
+ const views=view?'<div class="views" role="group" aria-label="Screenshots"><button aria-pressed="true">'+view[3]+'</button><button aria-pressed="false">Homepage</button></div>':'';
+ q('#detail').innerHTML='<div class="shot'+trim+'">'+pic+'</div>'+views+'<div class="inside"><h2 id="detailName">'+name+'</h2><p>'+story+'</p>'+(stack[img]?'<p class="project-tech">'+stack[img]+'</p>':'')+'<div class="detail-links">'+(i===0?'<a class="under" href="#engineering">Explore the data pipeline</a>':'')+link(site,'Visit '+site)+'</div></div>';
+ const choices=dialog.querySelectorAll('.views button'),shot=dialog.querySelector('.shot');
+ choices.forEach((choice,j)=>choice.onclick=()=>{
+  if(choice.getAttribute('aria-pressed')==='true')return;
+  choices.forEach(x=>x.setAttribute('aria-pressed',String(x===choice)));
+  shot.className='shot'+(j?' browser':trim);
+  shot.innerHTML=j?home:pic;
+ });
  const jump=dialog.querySelector('a[href="#engineering"]');
  if(jump)jump.onclick=()=>{dialog.close();q('#engineering-title').focus({preventScroll:true})};
  dialog.showModal();dialog.scrollTop=0};
