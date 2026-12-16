@@ -18,7 +18,7 @@
 <section id="web"><div class="sectionHead"><h2>Web projects</h2><div class="switch"><button aria-pressed="true"><svg viewBox="0 0 16 16"><path d="M0 0h7v7H0zM9 0h7v7H9zM0 9h7v7H0zM9 9h7v7H9z"/></svg>Grid</button><button aria-pressed="false"><svg viewBox="0 0 16 16"><path d="M0 1h16v2H0zM0 7h16v2H0zM0 13h16v2H0z"/></svg>List</button></div></div><div class="grid" id="gallery"></div></section>
 <section id="mobile"><div class="sectionHead"><h2>Mobile apps</h2><a class="under" href="https://apps.apple.com/ca/developer/michael-doyle/id1896303144">App Store profile</a></div><div class="grid" id="apps"></div><div id="native" style="margin-top:38px"></div></section>
 <section><div class="sectionHead"><h2>Other projects</h2></div><div id="more"></div></section>
-<section id="about"><h2>About me</h2><div><p>CampMatch started with a weekend of trying to plan school breaks for my kids. I had a dozen browser tabs open, each with a different set of dates, age limits and registration rules. I wanted one place to compare them.</p><p>I’ve worked on both sides of a product, from designing the interface for an NHL game to building the inventory software I use at Moon Raven Designs. I studied entrepreneurship at the University of Victoria.</p><p>I’m based in British Columbia and available for fully remote product work from Canada.</p><a class="under" href="https://www.linkedin.com/in/michael-doyle-114a7112/">Get in touch on LinkedIn</a></div></section>
+<section id="about"><h2>About me</h2><div><p>CampMatch started with a weekend of trying to plan school breaks for my kids. I had a dozen browser tabs open, each with a different set of dates, age limits and registration rules. I wanted one place to compare them.</p><p>I started in games at EA SPORTS, then spent nearly four years working across product management and UX at Referral SaaSquatch. I studied entrepreneurship at the University of Victoria.</p><p>I’m based in British Columbia and available for fully remote product work from Canada.</p><a class="under" href="https://www.linkedin.com/in/michael-doyle-114a7112/">Get in touch on LinkedIn</a></div></section>
 </main><footer><span>© Michael Doyle</span><a href="#top">Back to top</a></footer>
 <dialog aria-labelledby="detailName"><div id="detail"></div><button class="close" aria-label="Close">×</button></dialog>
 <script>
@@ -118,18 +118,6 @@ const items=[
   "Business"
  ],
  [
-  "Moon Raven HQ",
-  "Business",
-  "Manage studio inventory across Etsy and Shopify.",
-  "I built this for everyday work at Moon Raven Designs. The team can record incoming stock, count a shelf and check where an item is sold. A correction can be undone without changing the live stock counts on either storefront."
- ],
- [
-  "Tellmark",
-  "AI",
-  "Experiment with statistical watermarks in generated text.",
-  "I built a browser demonstration that shows how a key can change the odds of choosing particular words. Visitors can see how a detector looks for the resulting statistical pattern in the text."
- ],
- [
   "OM-5 Tether",
   "Hardware",
   "Capture and process focus stacks over USB.",
@@ -158,12 +146,6 @@ const items=[
   "Hardware",
   "Check Claude Code usage on a desk display.",
   "I adapted the open-source Clawdmeter project to retrieve usage over Wi-Fi and switch between accounts on the display itself. The ESP32 can roam between two networks without a Bluetooth connection to a computer."
- ],
- [
-  "Moon Sweepers Server",
-  "Creative",
-  "Prototype a persistent multiplayer world on a dedicated server.",
-  "I built an unofficial server prototype to keep a shared game world available independently of a player’s computer. I tested a Steam client joining, changing the terrain and recovering the saved world after a restart. Simultaneous multiplayer testing is still pending."
  ]
 ];
 const q=s=>document.querySelector(s),dialog=q('dialog'),link=(url,title)=>'<a class="under" href="https://'+url+'" target="_blank" rel="noopener">'+title+'</a>';
@@ -185,12 +167,11 @@ for(const [name,file,path,desc] of [
  const url='apps.apple.com/ca/app/'+path;
  q('#apps').insertAdjacentHTML('beforeend','<article><a href="https://'+url+'" target="_blank" rel="noopener" class="pair"><img src="'+file+'0.png" alt="'+name+' on iPhone"><img src="'+file+'1.png" alt="'+name+' second screen"></a><div class="caption"><h3>'+name+'</h3>'+link(url,'App Store')+'</div><p class="summary">'+desc+'</p></article>')
 }
-for(const i of [6,9,15,7,8,10,11,12,13,14,16,17]){
+for(const i of [6,9,13,7,8,10,11,12,14]){
  let [name,cat,desc,story,site,img]=items[i];
- const platform={6:'iOS and Android',9:'iOS and Android',15:'Android watch and iOS'}[i];
+ const platform={6:'iOS and Android',9:'iOS and Android',13:'Android watch and iOS'}[i];
  const row=document.createElement('details');
  row.innerHTML='<summary>'+name+'<span>'+(platform||cat)+'</span></summary>'+(img?'<div class="shot" style="max-width:690px;margin-bottom:18px"><img src="'+img+'.jpg" alt="'+name+' site"></div>':'')+'<p>'+story+' '+(site?link(site,'Visit '+name):'')+'</p>';
  q(platform?'#native':'#more').append(row)
 }
 </script></body></html>
-
